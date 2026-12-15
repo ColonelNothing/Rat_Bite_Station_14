@@ -18,6 +18,11 @@
     - id: BluespaceArtifact
     - id: GiftsPizzaPartyLarge
     - id: GiftsMedical
+    - id: DarkPriestMidround
+    - id: BureaucraticError #messes with jobslots which is always fun
+    - id: JobDistributionError #messes with jobslots which is always fun
+    - id: SlimesSpawn #makes hostile slime spawn randomly
+    - id:
 
 # Used in: Susrat, Squeakrat
 - type: entityTable
